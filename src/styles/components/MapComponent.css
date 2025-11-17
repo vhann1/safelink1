@@ -1,0 +1,90 @@
+/* React-Leaflet Map Styles */
+.leaflet-container {
+  font-family: 'Inter', sans-serif;
+  background: #f8fafc;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.leaflet-popup-content {
+  margin: 12px;
+  font-family: 'Inter', sans-serif;
+}
+
+.leaflet-control-zoom {
+  border: none !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.leaflet-control-zoom a {
+  background: white !important;
+  color: #374151 !important;
+  border-bottom: 1px solid #e5e7eb !important;
+  font-weight: 600;
+}
+
+.leaflet-control-zoom a:hover {
+  background: #f3f4f6 !important;
+}
+
+/* Custom marker styles */
+.user-location-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Geofence popup styles */
+.geofence-popup {
+  min-width: 200px;
+}
+
+.geofence-popup h6 {
+  margin: 0 0 8px 0;
+  color: #1f2937;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.geofence-popup .MuiTypography-body2 {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Legend styles */
+.map-legend {
+  display: flex;
+  gap: 16px;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+}
+
+.user-location {
+  background: #2563eb;
+}
+
+.safe-zone {
+  background: #10b981;
+}
+
+.alert-zone {
+  background: #ef4444;
+}

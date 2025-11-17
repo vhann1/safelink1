@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">safelink</string>
+    <string name="title_activity_main">safelink</string>
+    <string name="package_name">com.diwata.safelink</string>
+    <string name="custom_url_scheme">com.diwata.safelink</string>
+</resources>
